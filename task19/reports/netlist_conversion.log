@@ -1,0 +1,25 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Running command `read_verilog output/synth/vsdbabysoc.synth.v; write_verilog -noattr -nohex -nodec task19/vsdbabysoc_sta.v' --
+
+1. Executing Verilog-2005 frontend: output/synth/vsdbabysoc.synth.v
+Parsing Verilog input from `output/synth/vsdbabysoc.synth.v' to AST representation.
+Generating RTLIL representation for module `\vsdbabysoc'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog backend.
+
+2.1. Executing BMUXMAP pass.
+
+2.2. Executing DEMUXMAP pass.
+Dumping module `\vsdbabysoc'.
+
+End of script. Logfile hash: e8a95b1e52, CPU: user 0.79s system 0.07s, MEM: 70.16 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 94% 2x read_verilog (0 sec), 4% 2x write_verilog (0 sec), ...

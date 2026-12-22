@@ -1,0 +1,2 @@
+27f064c260221866fe45a4fb18bf852eb481b2b2e7d38a06760e38aa45bf8894  src/gds/avsddac.gds
+e064286ab5bbfe7bd6de13c4271205ee43305e56169387324da1c1e09f2fedde  src/lib/sky130_fd_sc_hd__tt_025C_1v80.lib

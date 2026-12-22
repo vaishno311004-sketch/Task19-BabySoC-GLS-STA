@@ -1,0 +1,77 @@
+OpenSTA 3.2.0 796cda403f Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+===== CLOCK INFORMATION =====
+Clock                   Period          Waveform
+----------------------------------------------------
+clk                      13.25        0.00      6.62
+===== WORST SETUP PATH =====
+Startpoint: _10392_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _10233_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _10392_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   6.9533    6.9533 ^ _10392_/Q (sky130_fd_sc_hd__dfxtp_1)
+   8.8874   15.8407 v _8062_/Y (sky130_fd_sc_hd__clkinv_1)
+   1.0778   16.9185 ^ _9277_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.2412   17.1597 v _9278_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.0000   17.1597 v _10233_/D (sky130_fd_sc_hd__dfxtp_1)
+            17.1597   data arrival time
+
+  13.2500   13.2500   clock clk (rise edge)
+   0.0000   13.2500   clock network delay (ideal)
+  -0.2500   13.0000   clock uncertainty
+   0.0000   13.0000   clock reconvergence pessimism
+            13.0000 ^ _10233_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.3787   12.6213   library setup time
+            12.6213   data required time
+-------------------------------------------------------------
+            12.6213   data required time
+           -17.1597   data arrival time
+-------------------------------------------------------------
+            -4.5384   slack (VIOLATED)
+
+
+===== WORST HOLD PATH =====
+Startpoint: _9423_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _10265_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _9423_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.5312    0.5312 v _9423_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.0000    0.5312 v _10265_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.5312   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0200    0.0200   clock uncertainty
+   0.0000    0.0200   clock reconvergence pessimism
+             0.0200 ^ _10265_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.1108   -0.0908   library hold time
+            -0.0908   data required time
+-------------------------------------------------------------
+            -0.0908   data required time
+            -0.5312   data arrival time
+-------------------------------------------------------------
+             0.6220   slack (MET)
+
+
+===== WORST SLACK =====
+worst slack max -4.5384
+===== WNS =====
+wns max -4.5384
+===== TNS =====
+tns max -1871.6808
